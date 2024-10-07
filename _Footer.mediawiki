@@ -29,11 +29,11 @@
 ==Les Sommets==
 ----
 === Mont Blanc === 
-<u>4 808 mètres</u> Situé dans le massif du Mont-Blanc, aux frontières entre France et Italie Point culminant des Alpes et de la France métropolitaine
+<u>4 808 mètres</u> Situé dans le massif du [https://fr.wikipedia.org/wiki/Mont_Blanc Mont-Blanc], aux frontières entre France et Italie Point culminant des Alpes et de la France métropolitaine
 [[https://github.com/jeremy-137/jeremy/blob/main/056prt-1920x960.jpg]]
 ----
 ===Mont Maudit=== 
-<u>4 465 mètres</u> Dans le massif du Mont-Blanc Second sommet le plus élevé de France
+<u>4 465 mètres</u> Dans le massif du Mont-Blanc le [https://fr.wikipedia.org/wiki/Mont_Maudit Mont Maudit] est le Second sommet le plus élevé de France
 [[https://github.com/jeremy-137/jeremy/blob/main/ob_a841fd_p1060336.jpg]]
 
 ----
