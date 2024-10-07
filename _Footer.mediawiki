@@ -1,6 +1,6 @@
 
 =Les 8 Sommets les plus hauts de France= 
-=='''Sommaire'''==
+==''Sommaire''==
 
 *'''Mont blanc'''
 **4 808 m
@@ -83,6 +83,15 @@
 *[https://www.tripori.com/blog/les-sommets-naturels-les-plus-hauts-de-france/ Tripori]
 
 *[https://chilowe.com/media/montagnes-mythiques-france/?srsltid=AfmBOophjawE6agiEhgHvpZxeBlrS9GWeYvFukymV8tMg62xqyuSFdQQ chilowe]
+
+==-Créateurs==
+
+*Git : [https://github.com/samy-benh Samy-benh]
+*Git : [https://github.com/jeremy-137 jeremy-137]
+
+==Liens utiles==
+*[https://github.com/samy-benh/Projet-GIT-TD1/blob/main/README.md readme]
+
 
 
 
